@@ -1,9 +1,12 @@
 __pycache__/
 .venv/
-archive.zip
+data/archive.zip
 # has other students' names/SRNs, not ours to publish
 docs/Section-A_Batches.xlsx
 # private viva prep for the two of us, not submitted
 docs/study_guide.*
 # handoff bundle for Ahan, not part of the repo
 for_ahan.zip
+# local sources, not deliverables
+docs/posterimage.png
+docs/writeup.html
