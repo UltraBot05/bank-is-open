@@ -31,7 +31,12 @@ game_tab, bank_tab, results_tab, plots_tab = st.tabs(["Pick a game", "Bet the se
 # so a tab fits on a laptop screen without scrolling
 with game_tab:
     c1, c2 = st.columns(2)
-    day = c1.selectbox("Game day", sorted(pred.date.dt.date.unique()), index=60)
+    days = sorted(pred.date.dt.date.unique())
+    # calendar limited to the test season; it can't grey out single days, so snap no-game days forward
+    day = c1.date_input("Game day", value=days[60], min_value=days[0], max_value=days[-1], format="DD/MM/YYYY")
+    if day not in days:
+        day = next(d for d in days if d > day)
+        c1.caption(f"No games that day, showing the next game day: {day:%d %b %Y}")
     games = pred[pred.date.dt.date == day]
     i = c2.selectbox("Game", games.index, format_func=lambda i: f"{games.away[i].upper()} @ {games.home[i].upper()}")
     g = pred.loc[i]
