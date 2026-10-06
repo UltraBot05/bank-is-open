@@ -3,3 +3,10 @@ base = "dark"
 primaryColor = "#F08A3C"  # same orange as the slides
 # default is 16px; larger so the demo is readable on a projector
 baseFontSize = 20
+headingFontSizes = ["2.2rem", "1.6rem", "1.3rem"]  # smaller title so each tab fits on one screen
+
+[server]
+runOnSave = true  # reload the app automatically when a file is saved
+
+[client]
+toolbarMode = "viewer"  # hide Streamlit's own developer buttons (Deploy, rerun) during the demo
