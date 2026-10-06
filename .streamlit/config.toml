@@ -1,0 +1,5 @@
+[theme]
+base = "dark"
+primaryColor = "#F08A3C"  # same orange as the slides
+# default is 16px; larger so the demo is readable on a projector
+baseFontSize = 20
