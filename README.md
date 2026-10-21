@@ -35,6 +35,9 @@ streamlit run app.py    # interactive demo at http://localhost:8501
 
 Self-check for the collaborative-filtering code: `python baselines.py` prints `ok`.
 
+Step-by-step version: open `walkthrough.ipynb` (Jupyter or VS Code) and run all cells. It imports the same `.py` files
+and shows each step's output: the raw data, the 328 features, every model, and the betting results (about 1 min).
+
 ## Approach
 
 - **Split:** same as the paper. Train on 2012-13 to 2015-16 (4,659 games), validate on 2016-17 (1,165), test on 2017-18 (1,165).
@@ -81,6 +84,7 @@ baselines.py     Random Forest, Collaborative Filtering
 neural.py        MLP, LSTM, training loop
 evaluate.py      train everything, metrics table, plots -> results/
 app.py           Streamlit demo
+walkthrough.ipynb  the whole pipeline step by step, with outputs
 data/            input CSVs
 results/         metrics, test-set predictions, plots
 docs/            assignment guidelines, reference paper/poster, our write-up and slides
